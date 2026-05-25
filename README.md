@@ -1,9 +1,5 @@
 # RenoCura
 
-<p align="center">
-  <img src="assets/diagrams/renocura_banner.png" alt="RenoCura Banner" width="100%">
-</p>
-
 <h3 align="center">
 An In-Silico Digital Twin Platform for Personalized Skin Regeneration and Scar Remodeling
 </h3>
