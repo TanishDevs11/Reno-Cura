@@ -56,22 +56,163 @@ Rather than functioning as a simple prediction tool, RenoCura is designed as a d
 
 # Problem Statement
 
-Skin injuries and regenerative therapies remain difficult to personalize due to:
+> “There is no accessible computational framework capable of dynamically simulating personalized skin regeneration and scar remodeling before experimental implementation.”
 
-- unpredictable healing outcomes,
-- fibrosis and scar formation,
-- inflammatory complications,
-- high experimental costs,
-- limited regenerative modeling tools,
-- and lack of dynamic simulation systems.
+---
 
-Although modern regenerative medicine techniques such as induced pluripotent stem cells (iPSCs) and gene editing technologies hold enormous promise, experimentally testing every regenerative strategy is expensive and time-intensive.
+# Background
 
-There is currently a major need for:
-- computational regenerative frameworks,
-- virtual therapeutic testing systems,
-- and biologically informed digital twin environments.
+Despite significant advances in regenerative medicine over the past decade, predicting and optimizing personalized skin healing outcomes remains a fundamentally unsolved challenge.
 
+The wound healing process involves tightly coupled interactions between:
+- immune cells,
+- fibroblasts,
+- keratinocytes,
+- and the extracellular matrix (ECM),
+
+all of which are highly:
+- patient-specific,
+- context-dependent,
+- and temporally dynamic.
+
+Current regenerative workflows are predominantly experimental, relying on:
+- costly wet-lab pipelines,
+- time-intensive validation cycles,
+- and limited personalized computational support.
+
+Although technologies such as:
+- induced pluripotent stem cells (iPSCs),
+- CRISPR gene editing,
+- and prime editing
+
+have demonstrated strong therapeutic potential, there remains a critical lack of computational platforms capable of virtually simulating and evaluating these regenerative strategies before experimental implementation.
+
+---
+
+# Core Biological Challenges
+
+## 1. Fibrosis & Scar Formation
+
+Dysregulated **TGF-β / SMAD signaling** can drive excessive collagen deposition and pathological scar formation following tissue injury.
+
+Healing outcomes vary significantly between individuals due to:
+- cytokine expression variability,
+- ECM composition,
+- immune activation profiles,
+- and regenerative capacity differences.
+
+As a result, scar prediction remains unreliable without patient-specific computational modeling.
+
+---
+
+## 2. Inflammatory Complexity
+
+Wound healing involves highly interconnected cytokine networks, including:
+- IL-6,
+- TNF-α,
+- IL-10,
+- and MMP family proteins.
+
+These signaling cascades generate:
+- non-linear healing dynamics,
+- unstable inflammatory transitions,
+- and unpredictable regenerative responses.
+
+Disruption in the transition from inflammation to proliferative repair can result in:
+- chronic wounds,
+- hypertrophic scars,
+- or impaired tissue remodeling.
+
+---
+
+## 3. iPSC Translation Gap
+
+Although iPSC-based regenerative therapies offer promising personalized treatment potential, current workflows lack computational systems capable of:
+- simulating reprogramming efficiency,
+- evaluating pluripotency stability,
+- predicting differentiation outcomes,
+- and estimating regenerative success prior to wet-lab experimentation.
+
+---
+
+## 4. Lack of Virtual Intervention Testing
+
+Testing regenerative interventions such as:
+- CRISPR knockouts,
+- pathway suppression,
+- or prime editing strategies
+
+requires extensive experimental iteration.
+
+Currently, there are no accessible in-silico frameworks capable of:
+- modeling pathway perturbations,
+- simulating regenerative responses,
+- or evaluating virtual gene-editing outcomes dynamically.
+
+---
+
+# Existing Research Gaps
+
+The field currently lacks:
+
+- Integrated computational platforms for regenerative outcome simulation
+- Biologically informed digital twin environments for wound healing
+- Dynamic temporal models for scar remodeling progression
+- Virtual CRISPR/prime editing simulation systems
+- Personalized regenerative prediction frameworks
+- Real-time tissue healing visualization systems
+
+---
+
+# The Gap RenoCura Addresses
+
+| Challenge | Current Limitation | RenoCura Solution |
+|---|---|---|
+| Healing unpredictability | No dynamic computational predictor | Biologically informed regeneration scoring |
+| Scar formation | Detectable only post-injury | Fibrosis pathway modeling and prediction |
+| Experimental cost | Wet-lab dependent workflows | In-silico simulation environment |
+| Lack of personalization | Generalized healing models | Patient-specific digital twin framework |
+| Intervention testing | Trial-and-error experimentation | Virtual CRISPR / prime editing perturbation |
+| Temporal healing analysis | Static biological snapshots | Dynamic day-by-day tissue simulation |
+
+---
+
+# RenoCura's Proposed Solution
+
+RenoCura proposes an:
+
+# **In-Silico Digital Twin Platform for Personalized Skin Regeneration**
+
+that integrates:
+- systems biology,
+- mechanistic pathway modeling,
+- machine learning,
+- regenerative simulation,
+- and dynamic tissue visualization
+
+to computationally model:
+- wound healing,
+- fibrosis progression,
+- regenerative outcomes,
+- and virtual therapeutic interventions.
+
+---
+
+# Formal Problem Statement
+
+Despite advances in regenerative medicine, predicting and optimizing personalized skin healing remains a major challenge due to the complex interactions between:
+- inflammation,
+- fibrosis,
+- cellular differentiation,
+- and tissue remodeling.
+
+Existing approaches rely heavily on costly and time-intensive experimental workflows while lacking computational systems capable of dynamically simulating regenerative outcomes and virtual therapeutic interventions.
+
+RenoCura aims to develop an in-silico digital twin platform that integrates systems biology, machine learning, and dynamic tissue simulation to:
+- model personalized skin regeneration,
+- predict scar formation,
+- simulate fibrosis progression,
+- and evaluate virtual CRISPR/prime editing strategies computationally before experimental implementation.
 ---
 
 # Project Vision
